@@ -1,0 +1,15 @@
+{
+  "name": "Mopidy DLNA (mopidy-dlna + mopidy-tunein)",
+  "version": "1.0",
+  "slug": "mopidy_dlna",
+  "description": "Mopidy with mopidy-dlna and mopidy-tunein preinstalled for Home Assistant",
+  "arch": ["armv7", "armhf", "aarch64", "amd64", "i386"],
+  "startup": "services",
+  "boot": "auto",
+  "options": {},
+  "schema": {},
+  "map": ["config:rw"],
+  "ports": {
+    "6680/tcp": 6680
+  }
+}
